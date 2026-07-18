@@ -1,0 +1,274 @@
+<!doctype html>
+<html>
+	<style>
+		table {
+		  width: 100%;
+		  border-collapse: collapse;
+		  margin: 20px 0;
+		  font-size: 16px;
+		  text-align: left;
+		}
+		th, td {
+		  padding: 10px 20px;
+		  border: 1px solid #ddd;
+		}
+		th {
+		  background-color: #f4f4f4;
+		}
+		td[colspan] {
+		  text-align: center;
+		  font-weight: bold;
+		  background-color: #f9f9f9;
+		}
+		tbody tr:nth-child(even) {
+		  background-color: #f9f9f9;
+		}
+	  </style>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<!-- Global site tag (gtag.js) - Google Analytics -->
+		<script async src="https://www.googletagmanager.com/gtag/js?id=G-DHX9FD5RTS"></script>
+		<script>
+		  window.dataLayer = window.dataLayer || [];
+		  function gtag(){dataLayer.push(arguments);}
+		  gtag('js', new Date());
+		  gtag('config', 'G-DHX9FD5RTS');
+		</script>
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
+		<title>Control Architectures Theory (CAT) Workshop - CDC 2026</title>
+		<link rel="stylesheet" type="text/css" href="style.css">
+		<style>
+			h3 {
+				margin-bottom: 5px;
+			}
+			/* Shared styling for organizers and speakers */
+			.section {
+				text-align: center;
+				margin-top: 30px;
+			}
+			.container {
+				display: grid;
+				grid-template-columns: repeat(3, 1fr); /* Ensures 3 items per row */
+				gap: 20px;
+				justify-content: center;
+			}
+			.item {
+				text-align: center;
+			}
+			.item img {
+				width: 180px;
+				height: 180px;
+				border-radius: 25%; /* Ensures the image is circular-ish */
+				object-fit: cover;
+				margin-bottom: 10px;
+			}
+			.item-name {
+				font-size: 14px;
+				font-weight: bold;
+			}
+		</style>
+	</head>
+
+	<body>
+		<h1>Control Architectures Theory (CAT) Workshop - CDC 2026</h1>
+
+		<!-- Organizers Section -->
+		<h3>Organizers</h3>
+		<div class="section">
+			<div class="container" style="grid-template-columns: repeat(3, 1fr);"> <!-- 3 per row for organizers -->
+				<div class="item">
+					<img src="pics/aaron-ames.png" alt="Aaron Ames">
+					<div class="item-name"><a href="http://ames.caltech.edu" target="_blank">Aaron Ames (Caltech)</a></div>
+				</div>
+				<div class="item">
+					<img src="pics/nikolai-matni.jpeg" alt="Nikolai Matni">
+					<div class="item-name"><a href="https://nikolaimatni.github.io" target="_blank">Nikolai Matni (UPenn)</a></div>
+				</div>
+				<div class="item">
+					<img src="pics/gioele-zardini.png" alt="Gioele Zardini">
+					<div class="item-name"><a href="https://gioele.science" target="_blank">Gioele Zardini (MIT)</a></div>
+				</div>
+			</div>
+		</div>
+
+		<h3>Relevant Info and Links</h3>
+		<ul>
+			<li><b>When?</b> December 14, 2026, full day.</li>
+			<li><b>Where?</b> At CDC 2026, Honolulu, Hawaii, USA. <b>Room: TBD</b>.</li>
+			<li><a href="https://cdc2026.ieeecss.org"> IEEE CDC 2026 Webpage </a></li>
+		</ul>
+
+		<h3>Motivation and Objectives</h3>
+The design and control of complex systems is one of the defining engineering challenges of this century.
+These systems are complex not only because of the intricacy of their individual components, but, more
+importantly, because of the intricate interactions among components, spanning multiple physical domains,
+temporal and spatial scales, and layers of abstraction. To illustrate the kinds of systems we are interested in,
+consider a sensor embedded in an autonomous vehicle, governed by a finely tuned circuit; the vehicle itself,
+which integrates a layered autonomy stack composed of hardware, perception, planning, and control modules;
+a fleet of such vehicles operating in a shared environment, coordinated to meet high-level objectives; and,
+finally, a broader urban mobility system in which this fleet interacts with public transit and human behavior.
+Each level is already complex in isolation, yet the most pressing design and control challenges arise from
+their interdependencies.<br><br>
+
+This workshop is motivated by the need for a unified theory of <b>layered control architectures (LCAs)</b>
+applicable across domains such as power systems, communication networks, autonomous robotics, biological
+collectives, and human sensorimotor control. Despite the diversity of these systems, they exhibit shared
+structural characteristics and recurrent control challenges, yet the tools to address them remain fragmented
+and domain-specific. While foundational control concepts are broadly applicable, current methods often
+operate in silos, targeting individual subsystems without accounting for the compositional or hierarchical
+nature of the full architecture.<br><br>
+
+Held in conjunction with a special session on the same topic, this workshop aims to seed a new interdisciplinary
+community centered on the study of control architectures and systems-level reasoning. Building on the success
+of the CDC 2024 and CDC 2025 editions (with over 100 researchers attending each), we will again convene
+researchers from robotics, control theory, applied mathematics, systems biology, neuroscience, and aerospace
+engineering to identify core challenges, share emerging methodologies, and develop a common language. A key
+outcome will be a collaboratively authored white paper outlining a long-term research agenda and identifying
+foundational problems, tools, and theoretical directions for layered and compositional control.
+
+
+		<!-- Speakers Section -->
+		<h3>Speakers</h3>
+		<div class="section">
+			<div class="container"> <!-- 3 per row for speakers -->
+				<div class="item">
+					<img src="pics/alessandro-abate.jpeg" alt="Alessandro Abate">
+					<div class="item-name"><a href="https://www.cs.ox.ac.uk/people/alessandro.abate/home.html" target="_blank">Alessandro Abate (University of Oxford, TBD)</a></div>
+				</div>
+				<div class="item">
+					<img src="pics/james-anderson.jpg" alt="James Anderson">
+					<div class="item-name"><a href="https://www.columbia.edu/~ja3451/" target="_blank">James Anderson (Columbia University)</a></div>
+				</div>
+				<div class="item">
+					<img src="pics/chris-verhoek.jpg" alt="Chris Verhoek">
+					<div class="item-name"><a href="https://chrisverhoek.com" target="_blank">Chris Verhoek (University of Pennsylvania)</a></div>
+				</div>
+				<div class="item">
+					<img src="pics/alberto-padoan.png" alt="Alberto Padoan">
+					<div class="item-name"><a href="https://www.albertopadoan.com" target="_blank">Alberto Padoan (University of British Columbia)</a></div>
+				</div>
+				<div class="item">
+					<img src="pics/matthew-hale.jpg" alt="Matthew Hale">
+					<div class="item-name"><a href="https://research.gatech.edu/people/matthew-hale" target="_blank">Matthew Hale (Georgia Institute of Technology)</a></div>
+				</div>
+				<div class="item">
+					<img src="pics/dimitra-panagou.jpg" alt="Dimitra Panagou">
+					<div class="item-name"><a href="https://aero.engin.umich.edu/people/panagou-dimitra/" target="_blank">Dimitra Panagou (University of Michigan)</a></div>
+				</div>
+				<div class="item">
+					<img src="pics/sylvia-herbert.jpeg" alt="Sylvia Herbert">
+					<div class="item-name"><a href="https://sylviaherbert.com" target="_blank">Sylvia Herbert (UC San Diego)</a></div>
+				</div>
+				<div class="item">
+					<img src="pics/runyu-zhang.jpg" alt="Runyu Zhang">
+					<div class="item-name"><a href="https://zardini.mit.edu/people/runyu-zhang" target="_blank">Runyu Zhang (MIT)</a></div>
+				</div>
+				<div class="item">
+					<img src="pics/inigo-incer.jpg" alt="Inigo Incer">
+					<div class="item-name"><a href="https://iincer.github.io" target="_blank">Inigo Incer (University of Michigan)</a></div>
+				</div>
+			</div>
+		</div>
+
+
+
+		<h3>Tentative Program</h3>
+		<p>
+			The workshop (full day, 8:45 am to 5:00 pm) will consist of a morning and afternoon session with talks
+			from diverse speakers, concluding with lightning talks and a poster session from selected students and
+			postdocs. Titles are tentative. <br><br>
+
+<table>
+    <thead>
+      <tr>
+        <th>Time</th>
+        <th>Speakers</th>
+        <th>Title</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>08:45-09:00</td>
+        <td>Ames, Matni, Zardini</td>
+        <td>Introduction to the workshop</td>
+      </tr>
+      <tr>
+        <td>09:00-09:30</td>
+        <td>Alessandro Abate (TBD)</td>
+        <td>Learning and Verification of complex systems</td>
+      </tr>
+      <tr>
+        <td>09:30-10:00</td>
+        <td>James Anderson</td>
+        <td>Architectures for Vision Based Control with World Models</td>
+      </tr>
+      <tr>
+        <td>10:00-10:30</td>
+        <td>Chris Verhoek and Nikolai Matni</td>
+        <td>A Quantitative Framework for Navigating Controller Design Tradeoffs</td>
+      </tr>
+      <tr>
+        <td>10:30-11:00</td>
+        <td colspan="2">Coffee break and discussions</td>
+      </tr>
+      <tr>
+        <td>11:00-11:30</td>
+        <td>Alberto Padoan</td>
+        <td>Separation principles for optimization architectures</td>
+      </tr>
+      <tr>
+        <td>11:30-12:00</td>
+        <td>Matthew Hale</td>
+        <td>Compositional Optimization for Layered Control Architectures</td>
+      </tr>
+      <tr>
+        <td>12:00-12:30</td>
+        <td>Dimitra Panagou</td>
+        <td>Interconnecting Task and Motion Planning under Constraints and Uncertainty</td>
+      </tr>
+      <tr>
+        <td>12:30-14:00</td>
+        <td colspan="2">Lunch break</td>
+      </tr>
+      <tr>
+        <td>14:00-14:30</td>
+        <td>Sylvia Herbert</td>
+        <td>Composable safety monitors for long-horizon complex tasks</td>
+      </tr>
+      <tr>
+        <td>14:30-15:00</td>
+        <td>Runyu Zhang</td>
+        <td>Structure-aware optimization for complex systems</td>
+      </tr>
+      <tr>
+        <td>15:00-15:30</td>
+        <td colspan="2">Coffee break and discussions</td>
+      </tr>
+      <tr>
+        <td>15:30-16:00</td>
+        <td>Inigo Incer</td>
+        <td>Designing Provably Safe and Secure Systems with Assume-Guarantee Contracts</td>
+      </tr>
+      <tr>
+        <td>16:00-onwards</td>
+        <td>Selected Students &amp; Postdocs</td>
+        <td>Lightning Talks and Poster Session</td>
+      </tr>
+    </tbody>
+  </table>
+
+		</p>
+
+		<h3>Students and Postdocs Session</h3>
+		<p>
+			Students and postdocs will be given the opportunity to present. More info soon.
+		</p>
+
+		<h3>Previous Editions</h3>
+		<p>
+			We ran the first two editions of CAT at <a href="https://cat-cdc24.github.io" target="_blank">CDC 2024</a> and <a href="https://cat-cdc25.github.io" target="_blank">CDC 2025</a>.
+		</p>
+
+	</body>
+</html>
